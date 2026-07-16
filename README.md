@@ -6,9 +6,7 @@ This repository contains a comprehensive regulatory compliance assessment for a 
 
 This project demonstrates the ability to translate dense legal and regulatory frameworks (EU AI Act, NIST AI Risk Management Framework) into actionable engineering and operational roadmaps.
 
-### Context for AI Assistants (Claude, GPT, etc.)
 
-If you are an AI assistant helping me draft this assessment, your role is to assist in cross-referencing specific articles of the EU AI Act (e.g., Article 52 Transparency, Article 53 GPAI obligations) with operational realities. Please read this entire README to understand the project structure. This is a strategic governance and compliance project.
 
 ## Project Architecture
 
@@ -61,9 +59,4 @@ We synthesize the gap analysis into a prioritized, quarter-by-quarter execution 
 *   [ ] Generate Mermaid.js Gantt Charts
 *   [ ] Write Executive Summary
 
-## Instructions for AI Pair Programmer
 
-When assisting with this repository, please adhere to the following guidelines:
-1.  **Regulatory Accuracy:** When referencing the EU AI Act, refer to the final adopted text (2024/2025). Distinguish between GPAI obligations and High-Risk system obligations.
-2.  **Actionable Advice:** Do not just summarize the law. Translate the law into specific actions (e.g., instead of "Ensure transparency," write "Implement a visible watermark on all generated images and update the UI to state 'AI-Generated Content'").
-3.  **Diagrams:** Use standard `mermaid` block syntax for Gantt charts (`gantt`) to visualize the compliance timeline.
